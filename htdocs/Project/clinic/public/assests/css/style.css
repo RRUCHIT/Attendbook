@@ -1,0 +1,182 @@
+:root {
+  --theme-purple: #9370DB;
+  --theme-purple-light: #B19CD9;
+  --theme-purple-dark: #7A5DC7;
+  --theme-peach: #FFDAB9;
+  --theme-peach-light: #FFE4C4;
+  --theme-peach-dark: #EECBAD;
+  --text-dark: #333333;
+  --text-muted: #6c757d;
+  --bg-light: #f8f9fa;
+  --border-radius: 10px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Base Styles */
+body {
+  background-color: var(--bg-light);
+  font-family: 'Roboto', sans-serif;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Theme Colors */
+.theme-purple {
+  color: var(--theme-purple);
+}
+
+.bg-theme-purple {
+  background-color: var(--theme-purple);
+  color: white;
+}
+
+.theme-peach {
+  color: var(--theme-peach-dark);
+}
+
+.bg-theme-peach {
+  background-color: var(--theme-peach);
+  color: var(--text-dark);
+}
+
+/* Buttons */
+.btn {
+  border-radius: var(--border-radius);
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--theme-purple);
+  border-color: var(--theme-purple);
+  color: white;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--theme-purple-dark);
+  border-color: var(--theme-purple-dark);
+  color: white;
+}
+
+.btn-primary.theme-peach {
+  background-color: var(--theme-peach);
+  border-color: var(--theme-peach);
+  color: var(--text-dark);
+}
+
+.btn-primary.theme-peach:hover, .btn-primary.theme-peach:focus {
+  background-color: var(--theme-peach-dark);
+  border-color: var(--theme-peach-dark);
+  color: var(--text-dark);
+}
+
+/* Navigation */
+.navbar {
+  background-color: var(--theme-purple);
+  box-shadow: var(--box-shadow);
+  padding: 0.75rem 1rem;
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  color: white;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link {
+  padding: 0.5rem 1rem;
+  margin: 0 0.25rem;
+}
+
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link:focus {
+  color: var(--theme-peach);
+}
+
+.navbar-nav .active > .nav-link {
+  color: var(--theme-peach);
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.feature-card {
+  height: 100%;
+  background-color: white;
+}
+
+.hero-card {
+  background-color: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+/* Forms */
+.form-control {
+  border-radius: var(--border-radius);
+  padding: 0.75rem 1rem;
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+  border-color: var(--theme-purple-light);
+  box-shadow: 0 0 0 0.25rem rgba(147, 112, 219, 0.25);
+}
+
+.form-label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+/* Tables */
+.table {
+  background-color: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+}
+
+.table thead th {
+  background-color: var(--theme-purple-light);
+  color: white;
+  border: none;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(147, 112, 219, 0.05);
+}
+
+/* Dashboard */
+.dashboard-card {
+  border-left: 4px solid var(--theme-purple);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 1rem;
+  }
+  
+  .btn {
+    padding: 0.4rem 1.2rem;
+  }
+}

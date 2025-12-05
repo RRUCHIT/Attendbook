@@ -1,0 +1,225 @@
+/* assets/css/style.css */
+:root {
+    --primary-color: #1A237E;
+    --secondary-color: #3949AB;
+    --accent-color: #F9A825;
+    --background-color: #F5F5F5;
+    --text-color: #212121;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    background-color: var(--primary-color) !important;
+    color: #fff !important;
+}
+
+.navbar-brand,
+.navbar-brand span {
+    color: #360ae7 !important;
+}
+
+.btn-outline-danger {
+    color: #dc3545 !important; /* Bootstrap's default danger red */
+    border-color: #dc3545 !important;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545 !important;
+    color: #fff !important;
+}
+
+/* Custom styles for enhanced UI */
+.table-hover tbody tr:hover {
+    background-color: #e0e0e0; /* Lighter grey on hover */
+    cursor: pointer;
+}
+
+.card {
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,.1);
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
+.card-header {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--primary-color);
+    font-weight: bold;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    border-radius: 5px;
+    border-color: var(--secondary-color);
+}
+
+.btn {
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-success {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.btn-success:hover {
+    background-color: #e69500; /* Slightly darker accent */
+    border-color: #e69500;
+}
+
+.btn-info {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-info:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.table-warning {
+    background-color: #fff3cd !important; /* Light yellow for dirty rows */
+}
+
+.summary-item {
+    margin-right: 2rem; /* More space between items */
+}
+
+/* Message Pop-up Styles */
+#message-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1050;
+}
+
+.message-popup {
+    padding: 15px 20px; /* Increased horizontal padding */
+    margin-bottom: 12px; /* Slightly more space between messages */
+    border-radius: 8px; /* Softer rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* More pronounced shadow */
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out; /* Added transform to transition */
+    transform: translateX(100%); /* Start off-screen to the right */
+    display: flex; /* Use flexbox for alignment */
+    align-items: center; /* Vertically align content */
+}
+
+.message-popup.show {
+    opacity: 1;
+    transform: translateX(0); /* Slide in */
+}
+
+.message-popup.success {
+    background-color: #28a745; /* Bootstrap success green */
+}
+
+.message-popup.error {
+    background-color: #dc3545; /* Bootstrap danger red */
+}
+
+.message-popup.info {
+    background-color: #17a2b8; /* Bootstrap info blue */
+}
+
+/* Optional: Add icons for better visual cues */
+.message-popup::before {
+    font-family: 'Font Awesome 5 Free'; /* Assuming Font Awesome is available */
+    font-weight: 900;
+    margin-right: 10px;
+    content: ''; /* Default empty content */
+}
+
+.message-popup.success::before {
+    content: '\f00c'; /* Checkmark icon */
+}
+
+.message-popup.error::before {
+    content: '\f06a'; /* Exclamation circle icon */
+}
+
+.message-popup.info::before {
+    content: '\f05a'; /* Info circle icon */
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+.p-3 {
+    padding: 1rem !important;
+}
+
+.rounded {
+    border-radius: 0.375rem !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important;
+}
+
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+.mt-5 {
+    margin-top: 3rem !important;
+}
+
+.mt-3 {
+    margin-top: 1rem !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.w-100 {
+    width: 100% !important;
+}
+
+
+
+
+
+
+
